@@ -1,0 +1,70 @@
+@font-face {
+  font-family: kalnia;
+  src: url(../fonte/Kalnia/Kalnia-VariableFont_wdth\,wght.ttf);
+}
+@font-face {
+  font-family: inter;
+  src: url(../fonte/Inter/Inter-VariableFont_opsz\,wght.ttf);
+}
+* {
+  margin: 0;
+  padding: 0;
+}
+/* navbar css */
+/* nav {
+  background-color: #cac1b2;
+  max-width: 100%;
+  padding: 10px;
+}
+a {
+  text-decoration: none;
+  color: #000053;
+}
+li {
+  list-style: none;
+} */
+
+body {
+  color: #000053;
+  background-color: #f3eee0;
+}
+h1,
+h2,
+h3,
+h4 {
+  font-family: kalnia;
+  padding: 10px;
+}
+
+p {
+  font-family: inter;
+  padding: 10px;
+  line-height: 2;
+}
+img {
+  width: 100%;
+}
+section {
+  background-color: #ffffff;
+  margin: 20px;
+  padding: 20px;
+}
+.knap {
+  background-color: #cac1b2;
+  padding: 20px;
+  margin: 20px 0;
+  display: inline-block;
+}
+.knap:hover {
+  background-color: #f3eee0;
+}
+dt {
+  font-family: kalnia;
+  font-size: 20px;
+}
+dl {
+  padding: 15px;
+}
+.Specs {
+  padding: 20px;
+}
